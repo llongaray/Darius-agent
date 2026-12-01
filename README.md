@@ -1,6 +1,6 @@
 # Darius Agent — WhatsApp comercial multiagente
 
-Branch 01. Seis funções: Search, Analitic, Design, SDR, Closer e SR. WhatsApp comercial e administrativo; e-mail comercial complementar para SDR, conforme autorização. Instagram e AutoPushFeed fora do escopo.
+Branch 01. Seis funções: Search, Analitic, Design, SDR, Closer e SR. WhatsApp comercial e administrativo via MCP local Baileys (não oficial); e-mail comercial complementar para SDR, conforme autorização. Instagram e AutoPushFeed fora do escopo.
 
 Base de integração para o runtime existente no Windows, com orquestrador SQLite de referência executável offline, contratos e testes. Não é integração real de transporte ou modelo. Produção desligada por padrão.
 
@@ -12,3 +12,5 @@ Base de integração para o runtime existente no Windows, com orquestrador SQLit
 - Abra Codex na raiz e peça para implementar PROMPT-CODEX.md.
 
 Nunca publique credenciais, dados pessoais, histórico de clientes ou imagens privadas no Git público.
+
+Cloud API não é dependência técnica. A integração real depende de autorização do provedor e validação local; não contornar restrições.

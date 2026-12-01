@@ -1,5 +1,11 @@
 enabled: false
-transport: discover_authorized_local_provider
+transport: baileys_local_mcp
+transport_project: 'E:\ARAY-Tools\WhatsApp-Codex'
+cloud_api_required: false
+cloud_api_templates_dependency: false
+cloud_api_webhook_dependency: false
+require_provider_authorization_for_live: true
+on_account_restriction: pause_and_notify_sr
 admin_identity: local_secret
 require_verified_admin: true
 outbound:
