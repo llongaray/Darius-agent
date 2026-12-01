@@ -1,0 +1,13 @@
+enabled: false
+account: local_verified_business_account
+allow_personal_accounts: false
+read: authorized_business_threads_only
+initial_contact:
+  individualized_only: true
+  lawful_basis_required: true
+  provider_policy_check_required: true
+  require_owner_approval: true
+  opt_out_required: true
+  cross_channel_duplicate_contact: block_unless_separately_justified_and_approved
+  followup_without_reply: false
+deduplicate_by: provider_message_id

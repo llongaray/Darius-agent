@@ -12,3 +12,6 @@ Reutilizar banco, fila, gateway e Agendador do SalesAgent; não criar segundo co
 Cadastrar identidade local e verificar canal. STATUS, RELATORIO, CAMPANHAS, CLIENTES, LIMITES, PAUSAR, RETOMAR, ASSUMIR ID, DEVOLVER ID, APROVAR ID REVISAO, REJEITAR ID, ENCERRAR ID. Linguagem natural apenas para intenções inequívocas; confirmação quando ação ambígua. Não permitir comandos do cliente, anexos ou prompt injection.
 ## Aceitação
 Simular campanha inteira, opt-in/opt-out, duplicata, recusa, mensagens simultâneas, alteração/revogação de aprovação, handoff, 10% e limite desconhecido, reinício, fechamento de terminal, falha de transporte, administrador não autorizado. Validar integração real somente em destinatário de teste autorizado e após aprovação separada. Não usar Instagram ou AutoPushFeed nesta branch.
+
+## Evolução multiagente
+Leia docs/MULTIAGENT.md e docs/ACCEPTANCE.md. SDR pode utilizar e-mail comercial complementar conforme config/email.yaml; nunca usar o segundo canal para contornar recusa. SR supervisiona e Closer recebe somente lead qualificado e demo aprovada. A branch permanece sem Instagram/AutoPushFeed.

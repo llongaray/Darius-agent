@@ -1,11 +1,8 @@
-# Instalação Windows — WhatsApp + regras de negócio
-
-Escopo: WhatsApp comercial e administrativo; não implementar Instagram, AutoPushFeed, Gmail ou anúncios.
-
-1. Pré-requisitos: Git, PowerShell, Python 3.10+, Codex CLI autenticado. Node apenas se necessário para integrações existentes. WSL não obrigatório.
-2. Clone em E:\ARAY-Tools\Darius-01-whatsapp. Use diretório separado dos projetos operacionais.
-3. Rode scripts/preflight.ps1 (somente leitura) e python -m unittest discover -s tests -v. Os testes são de referência offline, não certificam produção.
-4. Abra Codex na raiz e forneça PROMPT-CODEX.md. Audite E:\ARAY-Tools\SalesAgent, relatório existente e projetos do escopo. Não copie dados ou segredos ao clone.
-5. Instale skills no diretório global efetivo documentado pela versão do Codex; preserve skills e diretrizes antigas, backups e marcadores idempotentes. Skills dependem de configuração local; ao instalar, registre caminho absoluto deste clone, sem copiar segredos.
-6. Reutilize worker, SQLite e tarefa do Windows já existentes, ou implemente migração controlada, uma fila por consumidor, rollback. Dados em diretório local externo ao Git. Comece em dry_run; mantenha produção desligada.
-7. Audite APIs/MCPs, teste contratos reais, implemente adaptadores e gateway, validação ponta a ponta e relatório INSTALLATION-REPORT-DARIUS.md local. Só ative produção com aprovação explícita após testes.
+# Instalação Windows — Darius multiagente
+Pré-requisitos Git, PowerShell, Python 3.10+, Codex CLI autenticado. Node se necessário. Sem WSL obrigatório.
+1. Clone em pasta exclusiva em E:\Downloads ou E:\ARAY-Tools. Não sobrescreva SalesAgent.
+2. Rode scripts/preflight.ps1, python -m unittest discover -s tests -v e python -m runtime.pipeline --demo.
+3. Leia PROMPT-CODEX.md; audite E:\ARAY-Tools\SalesAgent e E:\ARAY-Tools\WhatsApp-Codex, o relatório instalado e o MCP comercial de e-mail. Use a conta empresarial configurada localmente, nunca contas pessoais. Não copiar credenciais nem dados ao clone.
+4. Instale as skills globais conforme documentação da versão real do Codex, preservando as existentes e registrando caminhos dos contratos. A configuração agents.yaml é do Darius, não é configuração nativa do Codex. Não habilite seis processos permanentes por padrão. Valide App Server e sessões por papel, preferindo concorrência limitada.
+5. Integre os contratos ao runtime existente. O runtime/pipeline.py é referência offline; não substituir banco operacional. Migrações com backup, rollback e um único consumidor por fila. Preserve agendador, heartbeat, monitor de limites e gateway.
+6. Implemente e teste adaptadores reais isolados, sem efeitos externos. Prove o funcionamento ponta a ponta de docs/ACCEPTANCE.md. Somente após autorização separada, faça teste com destinatário controlado e autorizado. Produção exige autorização específica. Relatório INSTALLATION-REPORT-DARIUS.md local.

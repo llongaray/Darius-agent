@@ -1,0 +1,71 @@
+schema_version: 1
+orchestrator: sr
+mode: dry_run
+runtime: existing_sales_agent
+session_strategy: isolated_by_role_and_conversation
+max_concurrent_inference_jobs: 2
+max_attempts_per_job: 2
+model_selection: discover_supported_local_models
+stop_new_inference_remaining_percent: 10
+unknown_limit_blocks_inference: true
+direct_transport_tools_for_models: false
+agents:
+  search:
+    name: "Codex Search"
+    responsibility: "Pesquisa de mercado e descoberta de potenciais clientes"
+    input: "campaign_brief"
+    output: "lead_candidates"
+    skill: "skills/codex-search/SKILL.md"
+    allow_direct_send: false
+    allow_self_approval: false
+  analitic:
+    name: "Codex Analitic"
+    responsibility: "Diagnóstico de necessidades e recomendação de produto"
+    input: "lead_candidates"
+    output: "diagnosis"
+    skill: "skills/codex-analitic/SKILL.md"
+    allow_direct_send: false
+    allow_self_approval: false
+  design:
+    name: "Codex Design"
+    responsibility: "Conceito visual e imagem demonstrativa"
+    input: "diagnosis"
+    output: "demo_manifest"
+    skill: "skills/codex-design/SKILL.md"
+    allow_direct_send: false
+    allow_self_approval: false
+  sdr:
+    name: "Codex SDR"
+    responsibility: "Qualificação e atendimento inicial"
+    input: "diagnosis"
+    output: "qualified_lead"
+    skill: "skills/codex-sdr/SKILL.md"
+    allow_direct_send: false
+    allow_self_approval: false
+  closer:
+    name: "Codex Closer"
+    responsibility: "Apresentação do produto e negociação"
+    input: "qualified_lead + demo_manifest"
+    output: "commercial_proposal"
+    skill: "skills/codex-closer/SKILL.md"
+    allow_direct_send: false
+    allow_self_approval: false
+  sr:
+    name: "Codex SR"
+    responsibility: "Supervisão, qualidade e comunicação com proprietário"
+    input: "all_events"
+    output: "approval_request + report"
+    skill: "skills/codex-sr/SKILL.md"
+    allow_direct_send: false
+    allow_self_approval: false
+handoffs:
+  search: [analitic]
+  analitic: [design, sdr]
+  design: [closer]
+  sdr: [closer]
+  closer: [sr]
+  sr: []
+gates:
+  closer_requires: [qualified_lead, approved_demo]
+  contact_requires: [verified_channel_eligibility, owner_approval, opt_out_check, deduplication]
+  binding_sale_requires_owner_approval: true

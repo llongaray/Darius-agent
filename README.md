@@ -1,15 +1,14 @@
-# Darius Agent — WhatsApp + regras de negócio
+# Darius Agent — WhatsApp comercial multiagente
 
-Branch: `01-whatsapp`.
+Branch 01. Seis funções: Search, Analitic, Design, SDR, Closer e SR. WhatsApp comercial e administrativo; e-mail comercial complementar para SDR, conforme autorização. Instagram e AutoPushFeed fora do escopo.
 
-WhatsApp comercial e administrativo; não implementar Instagram, AutoPushFeed, Gmail ou anúncios.
+Base de integração para o runtime existente no Windows, com orquestrador SQLite de referência executável offline, contratos e testes. Não é integração real de transporte ou modelo. Produção desligada por padrão.
 
-Base de configuração, skills, documentação e componentes offline de referência. Não é um runtime de produção completo: o Codex deve integrar os projetos reais instalados no Windows. Canais desabilitados por padrão. Nenhum segredo, dado de cliente ou arquivo operacional deve ser versionado.
+## Começar
+- Leia AGENTS.md, INSTALL.md, PROMPT-CODEX.md e docs/MULTIAGENT.md.
+- Execute scripts/preflight.ps1 (somente leitura).
+- Execute python -m unittest discover -s tests -v.
+- Execute python -m runtime.pipeline --demo para simular o fluxo com SQLite temporário.
+- Abra Codex na raiz e peça para implementar PROMPT-CODEX.md.
 
-## Início
-1. Clone esta branch em uma pasta exclusiva.
-2. Execute `powershell -NoProfile -File scripts/preflight.ps1`.
-3. Execute `python -m unittest discover -s tests -v`.
-4. Abra Codex na raiz e peça para executar PROMPT-CODEX.md.
-
-Leia INSTALL.md e docs/WHATSAPP.md.
+Nunca publique credenciais, dados pessoais, histórico de clientes ou imagens privadas no Git público.
