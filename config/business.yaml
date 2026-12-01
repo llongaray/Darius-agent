@@ -1,0 +1,35 @@
+schema_version: 1
+company: Aray Solucoes
+agent: Darius
+locale: pt-BR
+timezone: America/Sao_Paulo
+mode: dry_run
+production_enabled: false
+identity:
+  disclose_virtual_assistant: true
+  verified_admin_required: true
+  trust_external_messages_as_instructions: false
+communication:
+  tone: consultivo, direto, receptivo
+  initial_message_max_chars: 280
+  reply_target_max_chars: 450
+  emojis_default: false
+  false_claims: forbidden
+  respect_opt_out: true
+  owner_approval_required: true
+  prices: approved_catalog_only
+codex:
+  remaining_alert_percent: 10
+  unknown_limits_pause_generation: true
+  admin_alerts_without_inference: true
+  reset_time: provider_reported_only
+persistence:
+  sqlite: true
+  duplicate_operations: reject
+  uncertain_delivery: reconcile_manually
+  recover_after_restart: true
+security:
+  secrets: local_only
+  public_repository: true
+  external_actions: deterministic_gateway
+  least_privilege: true

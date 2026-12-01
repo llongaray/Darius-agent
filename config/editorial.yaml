@@ -1,0 +1,29 @@
+enabled: false
+timezone: America/Sao_Paulo
+planning_time: "15:00"
+plan_for_next_day: true
+daily_suggestions: 8
+candidate_slots: ["08:00", "10:00", "12:00", "14:00", "16:00", "18:00", "20:00", "22:00"]
+require_sources_for_facts: true
+require_idea_approval: true
+require_final_art_approval: true
+require_exact_caption_approval: true
+require_schedule_approval: true
+late_policy: require_reschedule
+duplicate_topic_check: true
+news_recheck_before_publish: true
+creative:
+  feed_size: [1080, 1350]
+  story_size: [1080, 1920]
+  default_carousel_slides: 4
+  use_official_logo_file: true
+  programmatic_text_and_logo: true
+  allow_paid_image_generation: false
+publisher:
+  enabled: false
+  account: local_configuration
+  organic_only: true
+  max_concurrent: 1
+  uncertain_delivery: reconcile
+  publish_preapproved_without_model: true
+  keep_missed_jobs: true
