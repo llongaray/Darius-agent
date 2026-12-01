@@ -6,3 +6,5 @@ Transporte-alvo: Baileys por meio do WhatsApp-Codex existente. Não exigir Meta 
 
 ## Biblioteca comercial obrigatória
 Leia business-rules/README.md e carregue seletivamente as regras de voz, personalização e etapa. Não usar exemplos como scripts fixos. SDR/Closer devem validar rascunho com business-rules/06-validacao/CHECKLIST.md; SR revisa qualidade e escalona. Não altere gates de autorização.
+
+Para WhatsApp, aplique obrigatoriamente business-rules/02-comunicacao/CONVERSA-WHATSAPP.md. Integre a saída em lista ordenada de balões ao gateway; nunca use a fragmentação para contornar limites ou ocultar a natureza automatizada. Preserve autorização, consentimento e auditoria.
