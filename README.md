@@ -14,3 +14,6 @@ Base de integração para o runtime existente no Windows, com orquestrador SQLit
 Nunca publique credenciais, dados pessoais, histórico de clientes ou imagens privadas no Git público.
 
 Cloud API não é dependência técnica. A integração real depende de autorização do provedor e validação local; não contornar restrições.
+
+## Biblioteca comercial
+Veja [business-rules/README.md](business-rules/README.md): voz, personalização, regras de negócio, atendimento SDR/Closer, supervisão SR e testes de qualidade.

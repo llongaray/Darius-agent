@@ -13,3 +13,5 @@
 12. Após validação da autorização do provedor e autorização separada do proprietário, testar transporte real apenas com destinatário controlado e autorizado. Registrar evidência sanitizada. Produção permanece desligada até decisão explícita.
 
 13. Validar contrato local Baileys/MCP em ambiente simulado sem credenciais Cloud API; simular restrição de conta e confirmar pausa sem tentativas de evasão.
+
+14. Executar casos de qualidade A–L definidos em business-rules/06-validacao/CHECKLIST.md. Demonstrar personalização baseada em evidência, continuidade, linguagem profissional natural e ausência de mensagens automáticas genéricas.

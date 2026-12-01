@@ -9,3 +9,5 @@ Pré-requisitos Git, PowerShell, Python 3.10+, Codex CLI autenticado. Node se ne
 
 ## Transporte definido pelo proprietário
 O transporte-alvo é o MCP local WhatsApp-Codex, baseado em Baileys (WhatsApp Web não oficial), já instalado em E:\ARAY-Tools\WhatsApp-Codex. Não exigir provisionamento da Meta Cloud API, Graph API, webhooks HTTP da Cloud API, tokens Meta, templates registrados ou janela de mensagens da Cloud API como dependências técnicas do adaptador Baileys. Não trocar o transporte automaticamente. Baileys não é oficialmente autorizado; seu uso pode contrariar os termos do WhatsApp Business e provocar bloqueio da conta. Validar autorização do provedor e consentimento dos destinatários antes de ativar produção; sem autorização, manter dry_run/mock. Não contornar restrições da conta ou mecanismos antispam.
+
+Inclua business-rules/ na instalação das referências de contexto: resolver caminho real do clone ou cópia local versionada, não duplicar todo conteúdo em todos os prompts. Confirme que SDR, Closer e SR conseguem acessar as referências e que as regras anteriores continuam vigentes.
