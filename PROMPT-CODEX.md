@@ -1,0 +1,7 @@
+# Instrução ao Codex CLI
+
+Implemente Darius a partir desta branch: WhatsApp + regras de negócio. WhatsApp comercial e administrativo; não implementar Instagram, AutoPushFeed, Gmail ou anúncios.
+
+Leia integralmente AGENTS.md, INSTALL.md, config e docs. Audite primeiro os projetos locais e relatório do SalesAgent. Preserve credenciais, sessões, dados, config.toml, AGENTS.md e todas as funcionalidades existentes. Não reinstale o que funciona. Use código e documentação reais como fonte de verdade, não invente endpoints. Faça backups e plano de rollback. Não use subagentes. Não desative segurança do Windows/Codex.
+
+Implemente somente o escopo desta branch. Use runtime offline como referência, não como substituto do runtime instalado. Aplique regras de negócio e aprovação versionada, persistência SQLite, deduplicação, recuperação e monitoramento real dos limites do Codex. Separe propostas do modelo de ações do gateway. Não envie mensagens, publique mídia nem altere contas durante desenvolvimento. Não exponha credenciais nos logs ou Git. Valide ferramentas de imagem quando aplicável, sem autorizar custos automaticamente. Execute os cenários de aceitação de docs/WHATSAPP.md. Teste fechamento do terminal e recuperação. Registre resultados, comandos, limitações e pendências no relatório local INSTALLATION-REPORT-DARIUS.md. Não considere produção pronta sem integração real e autorização do proprietário.

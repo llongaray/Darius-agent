@@ -1,0 +1,22 @@
+enabled: false
+transport: discover_authorized_local_provider
+admin_identity: local_secret
+require_verified_admin: true
+outbound:
+  require_opt_in: true
+  require_campaign_approval: true
+  daily_initial_cap: 5
+  initial_interval_seconds: [60, 180]
+  followup_without_reply: false
+  reply_artificial_delay_seconds: 0
+  working_hours: ["09:00", "18:00"]
+  working_days: [mon, tue, wed, thu, fri]
+  media_requires_approval: true
+  opt_out_permanent_until_new_valid_consent: true
+campaign:
+  trigger: "Bora trabalha!"
+  default_leads: 5
+  default_demos: 3
+  require_evidence: true
+  require_demo_review: true
+report_interval_minutes: 60
